@@ -1,0 +1,10 @@
+# Images
+*.jpg
+*.png
+*.jpeg
+# Documents lourds
+*.docx
+*.pdf
+*.odt
+*.synctex.gz
+
